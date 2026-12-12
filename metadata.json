@@ -1,0 +1,6 @@
+{
+  "name": "EDUSPACE",
+  "description": "Zamonaviy onlayn ta'lim platformasi: dasturlash, dizayn, sun'iy intellekt, biznes va tillar bo'yicha 108 ta professional kurs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
